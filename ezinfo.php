@@ -28,6 +28,7 @@ class xrowfeedInfo
     {
         return array( 'Name' => 'Extension xrow Feed',
                       'Version' => '1.0',
+                      'Official status' => 'Community Project',
                       'Copyright' => 'Copyright (C) 2012-2013 xrow GmbH',
                       'License' => 'GNU General Public License v2.0'
                      );

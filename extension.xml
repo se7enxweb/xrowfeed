@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>xrowFeed</name>
-        <version>1.1.0</version>
+        <version>1.0</version>
+        <status>community</status>
         <copyright>Copyright (C) 1999-2013 xrow GmbH</copyright>
         <license>GNU General Public License v3.0</license>
         <info_url></info_url>
